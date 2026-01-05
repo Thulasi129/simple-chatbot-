@@ -1,0 +1,5 @@
+The application cannot be run because the current Python version (3.14) is not compatible with the `tensorflow` library. 
+
+To run this application, you need to use a Python version between 3.7 and 3.12.
+
+Please create a new virtual environment with a compatible Python version and then try running the application again.

@@ -1,0 +1,98 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! How's it going?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Take care"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you later! Take care.",
+        "Bye! Come back again soon."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Any time!",
+        "My pleasure."
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "What is the admission process?",
+        "How can I get admission?",
+        "Tell me about admissions.",
+        "When do admissions start?"
+      ],
+      "responses": [
+        "Admissions for the upcoming academic year typically start in June. You can find all the details and the application form on our website's admission page.",
+        "The admission process involves filling out an online application, submitting required documents, and appearing for an entrance test. Please visit our official website for the detailed schedule."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses do you offer?",
+        "Can you tell me about the courses?",
+        "List of courses",
+        "I want to know about the available courses."
+      ],
+      "responses": [
+        "We offer a variety of undergraduate and postgraduate courses in fields like Computer Science, Electronics, Mechanical Engineering, and Business Administration. You can find the complete list on our website.",
+        "Our college provides B.Tech, M.Tech, and MBA programs. For a detailed curriculum, please check the 'Academics' section on our website."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fee structure?",
+        "How much are the fees?",
+        "Tell me about the fees.",
+        "Fee details"
+      ],
+      "responses": [
+        "The fee structure varies depending on the course. For a detailed breakdown, please visit the 'Fees' section on our official website.",
+        "You can find the complete fee details for all courses on our website. We also offer scholarship programs for eligible students."
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name?",
+        "Who are you?"
+      ],
+      "responses": [
+        "I am a simple college enquiry chatbot, here to help you.",
+        "You can call me your friendly college assistant."
+      ]
+    }
+  ]
+}
